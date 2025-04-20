@@ -1,4 +1,3 @@
-# RP2040-Zero
 ## Overview
 The RP2040-Zero is a cheap ($6-7 AUD, less from Ali) and compact RP2040 board with:
 - Gobs of GPIO pins (more than we need),
