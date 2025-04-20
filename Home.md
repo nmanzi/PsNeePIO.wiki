@@ -10,4 +10,4 @@ This project supports the following microcontrollers/boards:
 - Arduino Nano & Pro Mini (ATmega328)
 - Arduino Micro (ATmega32U4)
 - ATtiny85/45/25
-- [Waveshare RP2040-Zero](RP2040-Zero.md)
+- [RP2040-Zero](https://github.com/nmanzi/PsNeePIO/wiki/RP2040%E2%80%90Zero)
