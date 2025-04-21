@@ -17,3 +17,8 @@ The board is small enough to fit inside the PlayStation console (I like the spac
 
 ## Pinout
 ![ps1-modchip-diagram](https://github.com/user-attachments/assets/cf4be44d-6e66-4346-b160-4e4d9d4e46e6)
+
+## Testing Status
+### SCPH-7502
+The following video shows a functional install of the PsNee on an RP2040-Zero. The LED flashes blue when injecting SCEx.
+[![RP2040-Zero LED Operation](https://img.youtube.com/vi/MhdnnkbtAyM/0.jpg)](https://youtu.be/MhdnnkbtAyM)
